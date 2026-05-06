@@ -8,6 +8,7 @@ cc_library(
 cc_binary(
     name = "build_metrics_cli",
     srcs = ["main.cc"],
+    data = ["//data:sample_build_events.txt"],
     deps = [":build_metric"],
 )
 
