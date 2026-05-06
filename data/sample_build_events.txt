@@ -1,0 +1,5 @@
+compile //src:build_metric cache_hit 120
+compile //src:main cache_miss 850
+link //src:build_metrics_cli cache_miss 1400
+test //src:build_metric_test cache_hit 300
+test //src:integration_test failed 2200

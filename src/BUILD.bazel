@@ -1,0 +1,18 @@
+cc_library(
+    name = "build_metric",
+    srcs = ["build_metric.cc"],
+    hdrs = ["build_metric.h"],
+    visibility = ["//visibility:public"],
+)
+
+cc_binary(
+    name = "build_metrics_cli",
+    srcs = ["main.cc"],
+    deps = [":build_metric"],
+)
+
+cc_test(
+    name = "build_metric_test",
+    srcs = ["build_metric_test.cc"],
+    deps = [":build_metric"],
+)

@@ -1,0 +1,8 @@
+load(":metrics_report.bzl", "metrics_report")
+
+metrics_report(
+    name = "sample_dashboard",
+    cache_hit_rate = "40.00%",
+    failures = 1,
+    slow_actions = 2,
+)

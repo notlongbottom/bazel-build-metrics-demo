@@ -1,0 +1,4 @@
+module(
+    name = "bazel_build_metrics_demo",
+    version = "0.1.0",
+)
